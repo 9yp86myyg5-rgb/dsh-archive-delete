@@ -38,6 +38,15 @@
     "cleanup"
   ],
   "license": "MIT",
+  "author": "9yp86myyg5-rgb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9yp86myyg5-rgb/dsh-archive-delete.git"
+  },
+  "homepage": "https://github.com/9yp86myyg5-rgb/dsh-archive-delete#readme",
+  "bugs": {
+    "url": "https://github.com/9yp86myyg5-rgb/dsh-archive-delete/issues"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
