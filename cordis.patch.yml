@@ -1,0 +1,4 @@
+# dsh-archive-delete 的 bundle 层：把这个插件插进 profile 的插件树。
+- insert:
+    - id: session-delete
+      name: dsh-archive-delete

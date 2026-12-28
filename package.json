@@ -1,0 +1,52 @@
+{
+  "name": "dsh-archive-delete",
+  "version": "0.2.0",
+  "description": "在会话行的 ⋯ / 右键菜单里彻底删除会话：先停掉在跑的任务，再删日志、投影缓存与工作区记录，并级联删除下属子代理会话（对已归档会话同样有效）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "assets/logo.svg"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-ui-context-menu": "^0.3.0-rc.5"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "session",
+    "session-management",
+    "delete",
+    "purge",
+    "cleanup"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ],
+      "platform": "web"
+    }
+  }
+}
