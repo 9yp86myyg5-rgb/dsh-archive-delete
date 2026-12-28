@@ -5,12 +5,12 @@ permanently** to the session row menu (`⋯` or right-click).
 
 This is a real delete, not the built-in archive. Archiving only removes the row from the
 list: the log, the projection cache and the workspace record all stay, and the session can
-be restored. This plugin deletes them. It also works on sessions that are currently
-archived.
+be restored. This plugin deletes them.
 
 ## Usage
 
-1. Right-click a session row in the left sidebar (or open its `⋯` menu).
+1. Right-click a session row in the left sidebar (or open its `⋯` menu). Archived sessions
+   can be deleted the same way.
 2. Choose **Delete Session permanently**.
 3. The confirmation dialog lists exactly what will go: session count, subagent sessions,
    log size, projection cache size, and the owning workspace.
